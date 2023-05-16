@@ -1,7 +1,7 @@
 title: Eone_homepage
 description: A homepage.
 author: Rainbow_rabbit
-avatar: /persion_eone_log.png
+avatar: /personal_eone_log.png
 email: Eoneanyna@163.com
 
 plugins:
@@ -33,7 +33,7 @@ sink: sunset
 twitter:
   username: ngzhio
   card: summary
-logo: persion_eone_log.png
+logo: personal_eone_log.png
 social:
   name: Rainbow_rabbit
   links:
